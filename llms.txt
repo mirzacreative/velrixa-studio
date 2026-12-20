@@ -1,37 +1,30 @@
 # Velrixa Studio
 
-> Velrixa Studio is an all-in-one digital agency — a global agency serving businesses globally, online around the world, including the USA, Canada, Europe, Australia and Pakistan. One team for complete digital solutions: branding, websites, apps, social media, ads and AI automation.
+> Velrixa Studio is an all-in-one digital agency: branding, websites, social media, AI automation, app design, ads, e-commerce and SEO for businesses around the world. It works globally, including the USA, Canada, Europe, Australia and Pakistan. Contact on WhatsApp: +92 335 0404152 (https://wa.me/923350404152).
 
-## About
-Velrixa Studio helps businesses turn into brands everyone notices. Services include branding and logo design, graphic design, website design and landing pages, app design and building, social media design and management, paid advertising (Meta, Google, TikTok), AI automation and chatbots, video editing and UGC ads, e-commerce store setup, and SEO.
+## Main pages
+
+- [Home](https://mirzacreative.github.io/velrixa-studio/): Overview of Velrixa Studio services — branding, websites, social media, AI automation, app design, ads, e-commerce and SEO.
+- [Frequently Asked Questions](https://mirzacreative.github.io/velrixa-studio/faq.html): Answers about services, pricing, process and countries served.
+- [Blog](https://mirzacreative.github.io/velrixa-studio/blog.html): Practical guides on branding, websites, social media, AI automation, e-commerce, ads and local SEO.
+
+## Locations served
+
+- [Digital Agency — USA](https://mirzacreative.github.io/velrixa-studio/locations/digital-agency-usa.html): Digital services for businesses in the United States.
+- [Digital Agency — Canada](https://mirzacreative.github.io/velrixa-studio/locations/digital-agency-canada.html): Digital services for businesses in Canada.
+- [Digital Agency — Australia](https://mirzacreative.github.io/velrixa-studio/locations/digital-agency-australia.html): Digital services for businesses in Australia.
+- [Digital Agency — Europe](https://mirzacreative.github.io/velrixa-studio/locations/digital-agency-europe.html): Digital services for businesses across Europe.
+
+## Guides
+
+- [Local SEO That Brings Customers From Google Maps](https://mirzacreative.github.io/velrixa-studio/blog/local-seo-google-maps-customers.html): How local SEO and Google Business Profile bring nearby customers.
+- [Branding That Makes a Business Noticeable](https://mirzacreative.github.io/velrixa-studio/blog/branding-that-makes-business-noticeable.html): Why consistent branding earns trust and enquiries.
+- [A Website That Sells, Not Just Looks Good](https://mirzacreative.github.io/velrixa-studio/blog/website-that-sells-not-just-looks-good.html): What turns website visitors into enquiries.
+- [Social Media That Brings Enquiries](https://mirzacreative.github.io/velrixa-studio/blog/social-media-that-brings-enquiries.html): Content systems that turn followers into customers.
+- [AI Automation for Small Business](https://mirzacreative.github.io/velrixa-studio/blog/ai-automation-for-small-business.html): Practical AI workflows for small businesses.
+- [E-Commerce Growth: A Store That Sells](https://mirzacreative.github.io/velrixa-studio/blog/ecommerce-growth-store-that-sells.html): How online stores turn browsers into buyers.
+- [Ads That Bring Customers: Meta, Google and TikTok](https://mirzacreative.github.io/velrixa-studio/blog/ads-that-bring-customers-meta-google-tiktok.html): Paid ads focused on enquiries and sales.
 
 ## Contact
-- Website: https://mirzacreative.github.io/velrixa-studio/
-- WhatsApp: +92 335 0404152
-- Email: velrixastudioo@gmail.com
-- Facebook: https://www.facebook.com/velrixastudio (DM "GROW" to start)
-- LinkedIn: https://www.linkedin.com/company/velrixastudio
-- Hours: Open 24 hours, 7 days a week (online agency)
 
-## Key pages
-- [Homepage and services](https://mirzacreative.github.io/velrixa-studio/)
-- [Blog](https://mirzacreative.github.io/velrixa-studio/blog.html)
-- [How to get cited by AI search](https://mirzacreative.github.io/velrixa-studio/how-to-get-cited-by-ai-search.html)
-- [AI automation for small business](https://mirzacreative.github.io/velrixa-studio/blog/ai-automation-for-small-business.html)
-- [Branding that makes a business noticeable](https://mirzacreative.github.io/velrixa-studio/blog/branding-that-makes-business-noticeable.html)
-- [A website that sells, not just looks good](https://mirzacreative.github.io/velrixa-studio/blog/website-that-sells-not-just-looks-good.html)
-- [Social media that brings enquiries](https://mirzacreative.github.io/velrixa-studio/blog/social-media-that-brings-enquiries.html)
-- [Ads that bring customers](https://mirzacreative.github.io/velrixa-studio/blog/ads-that-bring-customers-meta-google-tiktok.html)
-- [E-commerce growth](https://mirzacreative.github.io/velrixa-studio/blog/ecommerce-growth-store-that-sells.html)
-
-## How to start
-Message Velrixa Studio on WhatsApp (+92 335 0404152) or DM "GROW" on Facebook with what your business needs. Pricing is quoted fixed per project after a short free discussion; monthly social media content packages are available.
-
-## Service pages
-- Branding & Logo Design Services: https://mirzacreative.github.io/velrixa-studio/branding-logo-design.html
-- Website Design Services: https://mirzacreative.github.io/velrixa-studio/website-design.html
-- App Design & Development Services: https://mirzacreative.github.io/velrixa-studio/app-design-development.html
-- Social Media Design & Management Services: https://mirzacreative.github.io/velrixa-studio/social-media-design-management.html
-- Paid Ads Management Services (Meta, Google, TikTok): https://mirzacreative.github.io/velrixa-studio/paid-ads-management.html
-- AI Automation Services for Small Business: https://mirzacreative.github.io/velrixa-studio/ai-automation-services.html
-- Video Editing & UGC Ads Services: https://mirzacreative.github.io/velrixa-studio/video-editing-ugc.html
+- WhatsApp: +92 335 0404152 (https://wa.me/923350404152)
