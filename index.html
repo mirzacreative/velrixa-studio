@@ -103,21 +103,20 @@ header{position:fixed; top:0; left:0; right:0; z-index:60}
   mask:linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); mask-composite:exclude;
   filter:drop-shadow(0 0 5px rgba(79,227,255,.95)) drop-shadow(0 0 13px rgba(30,155,224,.55));
   opacity:0; pointer-events:none}
-.btn:hover::before,.btn:focus-visible::before{animation:beamLap 1.05s cubic-bezier(.45,.05,.25,1) 1 both}
+.btn:hover::before,.btn:focus-visible::before{animation:beamLap 1.9s cubic-bezier(.45,.05,.25,1) 1 both}
 @keyframes beamLap{0%{--beam-a:0deg; opacity:0}10%{opacity:1}85%{opacity:1}100%{--beam-a:360deg; opacity:0}}
 .btn-primary:hover{box-shadow:0 16px 44px rgba(53,196,243,.6), 0 0 28px rgba(79,227,255,.55), inset 0 1px 0 rgba(255,255,255,.6)}
 .btn-ghost:hover{box-shadow:0 0 26px rgba(53,196,243,.5), 0 12px 30px rgba(0,0,0,.35)}
 
-/* ---------- primary buttons: periodic shine / flash sweep — narrow elegant streak like the original Velrixa site:
-   slow gentle sweep (~1.6s), then only a 0.5s pause before the next flash ---------- */
+/* ---------- primary buttons: periodic shine / flash sweep — slow elegant streak, long pause between flashes ---------- */
 .btn-primary{isolation:isolate}
 .btn-primary::after{content:""; position:absolute; inset:0; border-radius:inherit; z-index:1; pointer-events:none; overflow:hidden;
   background:linear-gradient(115deg, transparent 0%, transparent 43%, rgba(255,255,255,.10) 47.5%, rgba(255,255,255,.5) 50%, rgba(79,227,255,.22) 52.5%, transparent 57%, transparent 100%);
   background-size:260% 100%; background-position:170% 0; background-repeat:no-repeat;
   opacity:0; will-change:background-position,opacity;
-  animation:btnShine 2.1s cubic-bezier(.45,.05,.3,1) infinite}
-@keyframes btnShine{0%{background-position:170% 0; opacity:0}7%{opacity:1}76%{background-position:-80% 0; opacity:1}86%,100%{background-position:-80% 0; opacity:0}}
-.btn-primary:hover::after,.btn-primary:focus-visible::after{animation:btnShineHover 1.6s cubic-bezier(.45,.05,.3,1) 1 both}
+  animation:btnShine 5.2s cubic-bezier(.45,.05,.3,1) infinite}
+@keyframes btnShine{0%{background-position:170% 0; opacity:0}6%{opacity:1}52%{background-position:-80% 0; opacity:1}62%,100%{background-position:-80% 0; opacity:0}}
+.btn-primary:hover::after,.btn-primary:focus-visible::after{animation:btnShineHover 2.8s cubic-bezier(.45,.05,.3,1) 1 both}
 @keyframes btnShineHover{0%{background-position:170% 0; opacity:0}10%{opacity:1}90%{background-position:-80% 0; opacity:1}100%{background-position:-80% 0; opacity:0}}
 /* gentle stagger so nav, hero and form buttons do not all flash in sync */
 .nav .btn-primary::after{animation-delay:.7s}
@@ -223,18 +222,30 @@ form .btn-primary::after{animation-delay:2.05s}
 }
 @media(max-width:560px){
   .hero{padding-top:128px}
-  .hero-visual{min-height:470px}
-  .chip{width:48px;height:48px}.chip img{width:22px;height:22px}
+  .hero-visual{min-height:560px}
+  .dash{inset:64px 10px 64px 10px}
+  .chip{display:grid; width:42px;height:42px; top:auto !important; right:auto !important; bottom:auto !important; left:auto !important}
+  .chip img{width:20px;height:20px}
   .chip::after{display:none}
-  /* keep six round badges on-screen at phone width, hide the rest */
-  .chip{display:none}
-  .chip[data-depth="26"],.chip[data-depth="14"],.chip[data-depth="20"],.chip[data-depth="30"],.chip[data-depth="16"],.chip[data-depth="15"]{display:grid}
-  .chip[data-depth="26"]{top:-6px !important; left:0 !important}
-  .chip[data-depth="14"]{top:-6px !important; right:0 !important}
-  .chip[data-depth="20"]{top:42% !important; left:0 !important}
-  .chip[data-depth="30"]{top:42% !important; bottom:auto !important; right:0 !important}
-  .chip[data-depth="16"]{bottom:-4px !important; left:0 !important}
-  .chip[data-depth="15"]{bottom:-4px !important; right:0 !important}
+  /* all 18 round logo badges visible on mobile: top row, side pairs, bottom row */
+  .chip[data-name="Shopify"]{top:0 !important; left:0 !important}
+  .chip[data-name="Adobe Photoshop"]{top:0 !important; left:17% !important}
+  .chip[data-name="Canva"]{top:0 !important; left:34% !important}
+  .chip[data-name="Adobe Illustrator"]{top:0 !important; left:51% !important}
+  .chip[data-name="Meta"]{top:0 !important; left:68% !important}
+  .chip[data-name="Facebook"]{top:0 !important; right:0 !important}
+  .chip[data-name="Adobe Premiere Pro"]{top:23% !important; left:0 !important}
+  .chip[data-name="Google"]{top:23% !important; right:0 !important}
+  .chip[data-name="Instagram"]{top:43% !important; left:0 !important}
+  .chip[data-name="X"]{top:43% !important; right:0 !important}
+  .chip[data-name="Adobe After Effects"]{top:63% !important; left:0 !important}
+  .chip[data-name="TikTok"]{top:63% !important; right:0 !important}
+  .chip[data-name="LinkedIn"]{bottom:0 !important; left:0 !important}
+  .chip[data-name="CapCut"]{bottom:0 !important; left:17% !important}
+  .chip[data-name="ChatGPT"]{bottom:0 !important; left:34% !important}
+  .chip[data-name="WordPress"]{bottom:0 !important; left:51% !important}
+  .chip[data-name="YouTube"]{bottom:0 !important; left:68% !important}
+  .chip[data-name="WhatsApp"]{bottom:0 !important; right:0 !important}
 }
 
 /* ---------- marquee ---------- */
